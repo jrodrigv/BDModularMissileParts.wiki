@@ -22,6 +22,6 @@
 
 ![](http://i.imgur.com/Hjzn46y.png?1)
 
-- Now it is time to add the Procedural High explosive part.
+- Now it is time to add the Procedural High explosive part. This part contains High explosive material, depending on the amount of explosive material the blast power and radius will increase or decrease. 
 
 ![](http://i.imgur.com/lSVW1BX.png?1)
