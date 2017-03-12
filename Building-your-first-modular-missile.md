@@ -2,6 +2,6 @@
 
 ![](http://i.imgur.com/2gWCnbK.png?1)
 
-2. Drag and drop the Missile Core
+2. Drag and drop the Missile Coree
 
 ![](http://i.imgur.com/vv216Vh.png?1)
