@@ -23,3 +23,5 @@
 ![](http://i.imgur.com/Hjzn46y.png?1)
 
 - Now it is time to add the Procedural High explosive part.
+
+![](http://i.imgur.com/lSVW1BX.png?1)
