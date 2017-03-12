@@ -21,3 +21,5 @@
   * [Optional] You can change the shape of the procedural part - credit goes for the Procedural Parts mod!.
 
 ![](http://i.imgur.com/Hjzn46y.png?1)
+
+- Now it is time to add the Procedural High explosive part.
