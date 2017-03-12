@@ -8,4 +8,4 @@
 
 - This part allows you to configure all the parameters of the missile.
 
-![](http://i.imgur.com/306BPow.png)
+![](http://i.imgur.com/306BPow.png?1)
