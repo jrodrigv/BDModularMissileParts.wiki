@@ -11,6 +11,9 @@
 ![](http://i.imgur.com/306BPow.png?1)
 
 - On this tutorial we are going to build an Air to Ground - Laser guided missile.
-
+  * Change the guidance type to AGM/STS clicking on Guidance Mode button.
+  * Change the targeting mode to Laser clicking on Targeting Mode button.
+  * Set the Weapon Name clicking on Set Weapon Name UI button.
+  * [Optional] You can increase the Max Launch Range up to 50 km (useful for GPS targeting mainly)
 
 ![](http://i.imgur.com/Hjzn46y.png?1)
