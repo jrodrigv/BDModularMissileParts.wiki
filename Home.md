@@ -40,4 +40,4 @@ I have added to set of wings (all-moving) with pitch, yaw and roll to 100%. Keep
 
 ![](http://i.imgur.com/RUbw9ft.png?1)
 
-Note: Each Custom group is used by each stage. Custom01 = Stage  1, Custom02 = Stage 2. The next stage will be automatically triggered when all engines are flame-out.
+Note: Each Custom group is used by each stage. Custom01 = Stage  1, Custom02 = Stage 2... The next stage will be automatically triggered when all engines are flame-out.
