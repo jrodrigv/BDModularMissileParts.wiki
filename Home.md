@@ -31,6 +31,6 @@
 ![](http://i.imgur.com/h1OHL9b.png?1)
 
 - We also need some ailerons for our missile. I'm going to use the https://github.com/Crzyrndm/B9-PWings-Fork/releases for this. It is a very flexible mod to build and customise wings.
-
+I have added to set of wings (all-moving) with pitch, yaw and roll to 100%. Keep the Center of Lift behind, the center of mass.
 ![](http://i.imgur.com/pLCYITS.png?1)
 
