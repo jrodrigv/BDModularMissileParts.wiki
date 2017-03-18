@@ -36,3 +36,8 @@ I have added to set of wings (all-moving) with pitch, yaw and roll to 100%. Keep
 
 ![](http://i.imgur.com/pLCYITS.png?1)
 
+- Now we need to configure the stage of our missile. It only has one stage, so we need to go to Actions tab and add the SRB Activate engine action under Custom01 Action group.
+
+![](http://i.imgur.com/RUbw9ft.png?1)
+
+Note: Each Custom group is used by each stage. Custom01 = Stage  1, Custom02 = Stage 2. The next stage will be automatically triggered when all engines are flame-out.
