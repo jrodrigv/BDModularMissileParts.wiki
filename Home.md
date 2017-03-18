@@ -47,3 +47,6 @@ Note: Each Custom group is used by each stage. Custom01 = Stage  1, Custom02 = S
 ![](http://i.imgur.com/SJtR1Qd.png?1)
 ![](http://i.imgur.com/HHvLtpe.png?1)
 
+- Finally drop the missile into the Subssembly Drop Zone. 
+
+![](http://i.imgur.com/I0MAbR8.png?1)
