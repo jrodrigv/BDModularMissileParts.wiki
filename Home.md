@@ -17,6 +17,7 @@
   * Change the guidance type to AGM/STS clicking on Guidance Mode button.
   * Change the targeting mode to Laser clicking on Targeting Mode button.
   * Set the Weapon Name clicking on Set Weapon Name UI button.
+  * Reduce the Max off Boresight to 180, you don't need 360 for a laser guided missile.
   * [Optional] You can increase the Max Launch Range up to 50 km (useful for GPS targeting mainly).
   * [Optional] You can change the shape of the procedural part - credit goes for the Procedural Parts mod!.
 
