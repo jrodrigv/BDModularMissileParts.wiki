@@ -29,3 +29,8 @@
 - Wait! We need an engine right? This SRB should do the job!
 
 ![](http://i.imgur.com/h1OHL9b.png?1)
+
+- We also need some ailerons for our missile. I'm going to use the https://github.com/Crzyrndm/B9-PWings-Fork/releases for this. It is a very flexible mod to build and customise wings.
+
+![](http://i.imgur.com/pLCYITS.png?1)
+
