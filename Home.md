@@ -25,3 +25,7 @@
 - Now it is time to add the Procedural High explosive part. This part contains High explosive material, the blast power/radius is auto-calculated based on the mass of explosive material.
 
 ![](http://i.imgur.com/lSVW1BX.png?1)
+
+- Wait! We need an engine right? This SRB should do the job! (Of course you can choose wh
+
+![](http://i.imgur.com/h1OHL9b.png?1)
