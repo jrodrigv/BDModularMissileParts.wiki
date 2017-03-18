@@ -26,6 +26,6 @@
 
 ![](http://i.imgur.com/lSVW1BX.png?1)
 
-- Wait! We need an engine right? This SRB should do the job! (Of course you can choose wh
+- Wait! We need an engine right? This SRB should do the job!
 
 ![](http://i.imgur.com/h1OHL9b.png?1)
