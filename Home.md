@@ -42,7 +42,7 @@ I have added to set of wings (all-moving) with pitch, yaw and roll to 100%. Keep
 
 Note: Each Custom group is used by each stage. Custom01 = Stage  1, Custom02 = Stage 2... The next stage will be automatically triggered when all engines are flame-out.
 
-- At this point we are mostly done building out first missile. I'm going to create a subassembly that I will use afterwards to attach the missile to my plane. You can attach an adapter to the bottom of the SRB and re-root to it.
+- At this point we are mostly done building out first missile. I'm going to create a subassembly that I will use afterwards to attach the missile to my plane. You can attach an adapter to the bottom of the SRB and re-root to it. Save the missile before drop it!
 
 ![](http://i.imgur.com/SJtR1Qd.png?1)
 ![](http://i.imgur.com/HHvLtpe.png?1)
