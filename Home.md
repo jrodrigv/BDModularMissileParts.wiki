@@ -45,5 +45,5 @@ Note: Each Custom group is used by each stage. Custom01 = Stage  1, Custom02 = S
 - At this point we are mostly done building out first missile. I'm going to create a subassembly that I will use afterwards to attach the missile to my plane. You can attach an adapter to the bottom of the SRB and re-root to it.
 
 ![](http://i.imgur.com/SJtR1Qd.png?1)
-
+![](http://i.imgur.com/HHvLtpe.png?1)
 
